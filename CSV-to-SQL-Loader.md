@@ -22,10 +22,15 @@ It’s ideal for learning ETL fundamentals, automating small workflows, or build
 ## ⚙️ Features
 
 ✅ Reads any well-structured CSV file
+
 ✅ Automatically creates the SQL table if it doesn’t exist
+
 ✅ Works with SQLite (default), PostgreSQL, MySQL, or SQL Server
+
 ✅ Uses `pandas` and `SQLAlchemy` for fast and reliable loading
+
 ✅ Simple CLI usage for quick data ingestion
+
 ✅ Easy to extend with logging, validation, or batch inserts
 
 ---
